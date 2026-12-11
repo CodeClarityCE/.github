@@ -1,3 +1,3 @@
 module github.com/CodeClarityCE/fixture-go-library
 
-go 1.27.4
+go 1.27.5
