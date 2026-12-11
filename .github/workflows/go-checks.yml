@@ -33,7 +33,7 @@ jobs:
       contents: read
     # Keep in sync with the Dockerfiles and go.mod.
     container:
-      image: golang:1.27.4@sha256:5e8afd493a7124a8586e134d9b532731161d4b9becf9dee5a5956b107426f93d
+      image: golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb
     # Postgres and RabbitMQ for integration tests, reached by service name from the container.
     # Keep in sync with the dev stack's images in codeclarity-dev's docker-compose.yaml.
     services:
